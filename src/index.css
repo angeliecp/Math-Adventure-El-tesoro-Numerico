@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f172a; /* slate-900 */
+  color: #f8fafc; /* slate-50 */
+  font-family: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+  overflow: hidden; /* Evitar scrolls innecesarios para el juego */
+  user-select: none; /* Evitar selección accidental de textos */
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Botones accesibles de juego */
+.btn-game {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2rem;
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: 700; /* font-bold */
+  border-radius: 1.25rem; /* rounded-2xl */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+  cursor: pointer;
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+.btn-game:active {
+  transform: scale(0.95);
+}
+
+.btn-game:focus-visible {
+  outline: 4px solid #818cf8; /* indigo-400 */
+}
+
+.btn-game-primary {
+  background-color: #4f46e5; /* indigo-600 */
+  color: #ffffff;
+}
+.btn-game-primary:hover {
+  background-color: #6366f1; /* indigo-500 */
+}
+
+.btn-game-secondary {
+  background-color: #10b981; /* emerald-500 */
+  color: #ffffff;
+}
+.btn-game-secondary:hover {
+  background-color: #34d399; /* emerald-400 */
+}
+
+.btn-game-danger {
+  background-color: #ef4444; /* red-500 */
+  color: #ffffff;
+}
+.btn-game-danger:hover {
+  background-color: #f87171; /* red-400 */
+}
+
+.btn-game-accent {
+  background-color: #f59e0b; /* amber-500 */
+  color: #0f172a; /* slate-900 */
+}
+.btn-game-accent:hover {
+  background-color: #fbbf24; /* amber-400 */
+}
+
+/* Modales y overlays */
+.game-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(2, 6, 23, 0.75); /* slate-950/75 */
+  backdrop-filter: blur(4px);
+  z-index: 50;
+  padding: 1rem;
+}
+
+.game-modal {
+  background-color: #1e293b; /* slate-800 */
+  border: 4px solid #334155; /* slate-700 */
+  border-radius: 1.5rem; /* rounded-3xl */
+  padding: 2rem;
+  max-width: 32rem; /* max-w-lg */
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  position: relative;
+  text-align: center;
+}
